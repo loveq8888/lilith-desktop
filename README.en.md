@@ -1,35 +1,46 @@
-﻿# Lilith · 婣渊
+# Lilith · 婣渊
 
-When you stop typing, she stops too. Bring the pointer closer and see where she looks.
+**She just picked up the keyboard. You threw the mouse again.**
 
-**Windows x64** · [Download the EXE](https://github.com/loveq8888/lilith-desktop/releases/latest/download/Lilith-0.7.0-win-x64.exe) · [Release notes and checksum](https://github.com/loveq8888/lilith-desktop/releases/latest) · [中文](README.md)
+Neither of you is leaving work on time.
 
-![Lilith follows the pointer, casts a moon spell and goes for a walk](media/lilith.gif)
+[**Download Lilith 0.8.6 for Windows x64 ↗**](https://github.com/loveq8888/lilith-desktop/releases/download/v0.8.6/Lilith-0.8.6-win-x64.exe) · [Release notes and checksum](https://github.com/loveq8888/lilith-desktop/releases/tag/v0.8.6) · [中文](README.md)
 
-*Rendered by the app with simulated input. The interface is in Chinese.*
+![Lilith follows the pointer, casts a spell and sneaks off for a walk](media/lilith.gif)
 
-### First steps
+*Rendered in 0.7.0 with simulated input. The app speaks Chinese.*
 
-1. Save the EXE in a writable folder. Quit any earlier copy from the tray, then double-click the file. Lilith appears near the bottom right of your primary screen.
-2. Move the pointer, then hold Ctrl and tap S. Watch her look up and press the matching blank keys. Drag her with the left mouse button.
-3. Right-click her and choose 看动作 → 月光闪现 to preview the spell. Enable 中键魔法闪现 and middle-click an empty spot in a regular window to visit it. Middle-click Lilith to go home. The app does not consume the original click, so avoid browser tabs.
+Lilith is a tiny goddess who lives on your Windows desktop. She types along with you. When you stop, she studies the keys for a moment before looking up at you.
 
-![Neutral, curious and amused](media/glance.png)
+How the keyboard broke in half while you were getting coffee is a mystery to her, too.
 
-### Controls and updates
+## Three things to try
 
-Double-click her tray icon to bring her home. If input stops, check 暂停跟随 (pause) and try 键鼠状态 → 重连键鼠 (reconnect). Right-click and select 退出 to quit.
+- **Click another window.** Watch the bottom right corner. She follows with a snap of her fingers. Tap Ctrl three times to give her some space, and three more to bring her along again.
+- **Pick her up and wait.** First the mouse slips away. Then the keyboard goes. Put her down and fling the mouse across the floor before she gets to it. Watch her change course.
+- **Type as fast as you can.** Stick around after the last word. Give her a moment to catch her breath, then tap her on the head.
 
-检查更新 checks this repository for a stable release. Confirm to download it, verify its size, SHA-256 and version, then restart. Previous copies stay in place. To roll back, quit the new copy and open an older one. Remove the EXE and optional lilith.ini file to uninstall. No service or automatic startup is installed.
+![Lilith glances up, tilts her head and smiles](media/glance.png)
 
-The portable app is unsigned and targets Windows x64 with .NET Framework 4.8. Check the source and follow Windows security guidance. A checksum verifies file integrity but cannot authenticate the publisher. Other operating systems and all combinations of display scaling have not been tested.
+## Getting started
 
-### Privacy and limitations
+Save the EXE in a writable folder and run it. Requires Windows x64 and .NET Framework 4.8. The app is unsigned. Check the source and Windows security prompts.
 
-While running, Lilith uses background key positions, key presses and releases, pointer location and mouse button states to animate locally. She does not save or transmit typed content. Window interactions use bounds and foreground status without reading window contents. Speech uses the local Windows voice engine. Only manual update checks and downloads contact GitHub. Saving an outfit writes two preferences and a date to lilith.ini beside the app.
+Right-click Lilith and look for 检查更新 to check for updates. Alternatively, exit the old copy before starting the new one. Keep the previous file to roll back.
 
-The main keyboard is supported. Numpad coverage is incomplete. Each hand favors one target when pressing several keys. Animation timing and interactions may vary across apps.
+Double-click her tray icon to bring her back. For input trouble, try 键鼠状态 → 重连键鼠. Choose 退出 to quit.
 
-[Report a problem](https://github.com/loveq8888/lilith-desktop/issues) with your version, scaling and steps to reproduce. Redact personal details from screenshots.
+<details>
+<summary>What can she see?</summary>
 
-This is a distribution repository. Source code is private. No permission to reuse the character artwork or other assets is granted.
+The app uses key positions and press/release events, pointer coordinates, mouse buttons, foreground window bounds and monitor work areas in the background. It does not read window text or store or upload what you type. Voice uses local system speech.
+
+It checks GitHub for updates by default and asks before downloading. Disable 新版提醒 under 更新 to turn off reminders. Updates verify size, SHA-256 and version. Checksums do not replace code signing.
+
+No service or automatic startup. Quit and delete the EXE to remove it. Optional settings are stored in lilith.ini beside the app and %LOCALAPPDATA%\LilithDesktop\reminders.txt.
+
+</details>
+
+Monitor positions follow Windows display settings. Numpad support is partial and some turns still show slight ghosting. [Report an issue](https://github.com/loveq8888/lilith-desktop/issues) with the version and display scaling. Hide private details in screenshots.
+
+Distribution only. Source code is private. No rights to reuse character art or other assets are granted.
