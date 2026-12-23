@@ -1,18 +1,16 @@
 # Lilith · 婣渊
 
-**She just picked up the keyboard. You threw the mouse again.**
+**You were gone for ten seconds. She already put the keyboard back together.**
 
-Neither of you is leaving work on time.
+A tiny companion for your Windows desktop. She types along with you. Pick her up, wait for the mouse to drop, then toss it again just as she reaches for it.
 
-[**Download Lilith 0.8.6 for Windows x64 ↗**](https://github.com/loveq8888/lilith-desktop/releases/download/v0.8.6/Lilith-0.8.6-win-x64.exe) · [Release notes and checksum](https://github.com/loveq8888/lilith-desktop/releases/tag/v0.8.6) · [中文](README.md)
+[**Download Lilith 0.8.8 for Windows x64**](https://github.com/loveq8888/lilith-desktop/releases/download/v0.8.8/Lilith-0.8.8-win-x64.exe) · [Release notes and checksums](https://github.com/loveq8888/lilith-desktop/releases/tag/v0.8.8) · [中文](README.md)
 
-![Lilith follows the pointer, casts a spell and sneaks off for a walk](media/lilith.gif)
+![Lilith smashes her keyboard in two, puts it back together and gets straight back to typing](media/fetch.gif)
 
-*Rendered in 0.7.0 with simulated input. The app speaks Chinese.*
+*What incident? She’s been working this whole time.*
 
-Lilith is a tiny goddess who lives on your Windows desktop. She types along with you. When you stop, she studies the keys for a moment before looking up at you.
-
-How the keyboard broke in half while you were getting coffee is a mystery to her, too.
+**After the first launch, Lilith starts when you sign in to Windows by default.** Right-click her and uncheck 开机自启动 to turn it off. The app uses Chinese menus and speech.
 
 ## Three things to try
 
@@ -37,10 +35,10 @@ The app uses key positions and press/release events, pointer coordinates, mouse 
 
 It checks GitHub for updates by default and asks before downloading. Disable 新版提醒 under 更新 to turn off reminders. Updates verify size, SHA-256 and version. Checksums do not replace code signing.
 
-No service or automatic startup. Quit and delete the EXE to remove it. Optional settings are stored in lilith.ini beside the app and %LOCALAPPDATA%\LilithDesktop\reminders.txt.
+No system service is installed. Before uninstalling or rolling back, uncheck 开机自启动, quit and delete the new EXE. Optional settings are stored in lilith.ini beside the app and %LOCALAPPDATA%\LilithDesktop\reminders.txt. A startup preference marker is kept under HKCU\Software\LilithDesktop.
 
 </details>
 
-Monitor positions follow Windows display settings. Numpad support is partial and some turns still show slight ghosting. [Report an issue](https://github.com/loveq8888/lilith-desktop/issues) with the version and display scaling. Hide private details in screenshots.
+The GIF shows a simulated-input sequence rendered in 0.8.7. The same animations ship in 0.8.8. Some poses can jump when lifted, sitting sideways or leaving the desk. Monitor positions follow Windows display settings. Numpad support is partial and some turns still show slight ghosting. [Report an issue](https://github.com/loveq8888/lilith-desktop/issues) with the version and display scaling. Hide private details in screenshots.
 
 Distribution only. Source code is private. No rights to reuse character art or other assets are granted.

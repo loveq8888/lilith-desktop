@@ -1,18 +1,16 @@
 # 婣渊 · Lilith
 
-**她刚把键盘抱起来。你又把鼠标扔远了。**
+**你才离开工位十秒。她连键盘都拼回去了。**
 
-这下好了。你俩谁也别想准时下班。
+住在 Windows 窗角的小搭子。你打字，她陪你敲。你拎起她，掉下来的鼠标还可以再扔一次。
 
-[**下载婣渊 0.8.6 · Windows x64 ↗**](https://github.com/loveq8888/lilith-desktop/releases/download/v0.8.6/Lilith-0.8.6-win-x64.exe)　·　[版本与校验值](https://github.com/loveq8888/lilith-desktop/releases/tag/v0.8.6)　·　[English](README.en.md)
+[**下载婣渊 0.8.8 · Windows x64**](https://github.com/loveq8888/lilith-desktop/releases/download/v0.8.8/Lilith-0.8.8-win-x64.exe)　·　[更新说明与校验值](https://github.com/loveq8888/lilith-desktop/releases/tag/v0.8.8)　·　[English](README.en.md)
 
-![婣渊跟着光标转头，抬手施法，溜下桌散步](media/lilith.gif)
+![婣渊举起键盘砸成两截，又把它拼好，坐回去继续打字](media/fetch.gif)
 
-*用 0.7.0 的桌宠程序和模拟输入录制。*
+*刚才发生什么了？她说她一直在上班。*
 
-婣渊是住在 Windows 桌面上的小女神。你打字，她也跟着敲。你停下来，她还盯着键盘看了一会儿，才慢慢抬起头来。
-
-至于你去倒杯水的工夫，键盘怎么就碎成了两半，她大概也很想知道。
+**第一次打开后，婣渊默认随当前用户登录 Windows 启动。** 想偶尔见面，右键点她，取消勾选「开机自启动」就好。
 
 ## 第一次见面，试试这三件事
 
@@ -37,10 +35,10 @@
 
 默认会向 GitHub 检查新版，确认后才下载。右键在「更新」里可以关掉「新版提醒」。更新会核对文件大小、SHA-256 和版本号。校验值不能替代数字签名。
 
-没有安装服务或开机自启。退出后可删除 EXE。若需清除本地设置，还有同目录的 lilith.ini（如有）和 %LOCALAPPDATA%\LilithDesktop\reminders.txt。
+不安装系统服务。卸载或退回旧版前，请取消「开机自启动」，再退出并删除新版 EXE。若需清除本地设置，还有同目录的 lilith.ini（如有）、%LOCALAPPDATA%\LilithDesktop\reminders.txt 和当前用户注册表 HKCU\Software\LilithDesktop 下的启动设置标记。
 
 </details>
 
-多屏位置按 Windows 显示设置计算。数字小键盘尚未完整适配，部分转身动作仍有轻微重影。遇到问题欢迎[告诉我当时发生了什么](https://github.com/loveq8888/lilith-desktop/issues)，带上版本和屏幕缩放，截图记得遮住个人信息。
+动图取自 0.8.7 程序模拟输入演示，0.8.8 沿用同一套动作。拎起、侧坐和离桌时偶有跳帧。多屏位置按 Windows 显示设置计算。数字小键盘尚未完整适配，部分转身动作仍有轻微重影。遇到问题欢迎[告诉我当时发生了什么](https://github.com/loveq8888/lilith-desktop/issues)，带上版本和屏幕缩放，截图记得遮住个人信息。
 
 本仓库仅供下载。程序源码未公开，角色原画等素材未授权再利用。
